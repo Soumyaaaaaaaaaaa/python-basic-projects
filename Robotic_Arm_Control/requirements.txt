@@ -1,0 +1,3 @@
+# Robotic Arm Control Simulator Requirements
+# This application uses standard Python libraries (Tkinter, math, time)
+# No external package installation is required.
